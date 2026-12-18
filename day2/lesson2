@@ -1,0 +1,29 @@
+import torch
+
+t = torch.arange(6)
+b = torch.arange(6)
+
+t = t.reshape(3, 2)
+print("\n", t)
+
+t1 = t.unsqueeze(1)
+print("\n", t1)
+t1 = t.unsqueeze(0)
+print("\n", t1)
+
+t1 = t.unsqueeze(2)
+print("\n", t1)
+
+print("\n", b.unsqueeze(1))
+
+
+b = b.t()
+print(b)
+
+w = torch.tensor([4.0], requires_grad=True)
+c = torch.tensor([3.0])
+
+ww = w * w
+ww = ww ** 2
+ww.backward()
+print(ww.grad)
