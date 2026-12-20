@@ -23,7 +23,7 @@ print(b)
 w = torch.tensor([4.0], requires_grad=True)
 c = torch.tensor([3.0])
 
-ww = w * w
+ww = w * c
 ww = ww ** 2
-ww.backward()
-print(ww.grad)
+w.backward()
+print(w.grad)
